@@ -36,6 +36,8 @@ def main():
 
     print(f"\nTotal size : {total_mb:.2f} MB x {copies} copy/copies = {needed_mb:.2f} MB")
     print(f"Est. time  : {seconds:.1f} seconds ({seconds / 60:.2f} minutes)")
+    print(f"Total GB   : {needed_mb / 1024:.2f} GB")
+    print(f"Est. hours : {seconds / 3600:.2f} hours")
     if needed_mb > storage_mb:
         print(f"Result     : NOT ENOUGH SPACE. Short by {needed_mb - storage_mb:.2f} MB.")
     else:
