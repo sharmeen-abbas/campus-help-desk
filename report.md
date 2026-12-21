@@ -90,11 +90,8 @@ Result: D201 Laptop (Ali), D202 Desktop (Sara), D204 Laptop (Hina).
 |---|---|---|---|
 | Normal case | 3 files (500, 1500, 1000 MB), 2 copies, 10 GB storage, 100 Mbps | Total = 3000 × 2 = 6000 MB. Time = 6000 × 8 ÷ 100 = 480 s (8 min). 6000 < 10 × 1024 = 10240, so it fits. | 6000.00 MB, 480.0 seconds (8.00 minutes), backup fits |
 | Invalid input | File 2 size `-9` | The program prints an error and asks for file 2 again. | "Value must be greater than zero. Try again." and the program asked for file 2 again |
-| Own feature (branch) | Same as the normal case | Total GB = 6000 ÷ 1024 = 5.86 GB. Hours = 480 ÷ 3600 = 0.13 hours. | Total size : 3000.00 MB x 2 copy/copies = 6000.00 MB
-Est. time  : 480.0 seconds (8.00 minutes)
-Total GB   : 5.86 GB
-Est. hours : 0.13 hours
-Result     : The backup FITS in the available storage. |
+| Own feature (branch) | Same as the normal case | Total GB = 6000 ÷ 1024 = 5.86 GB. Hours = 480 ÷ 3600 = 0.13 hours. | Total GB : 5.86 GB. Est. hours : 0.13 hours
+
 
 Normal case:
 
